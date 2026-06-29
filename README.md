@@ -46,5 +46,5 @@ Agent 不是凭空运行的——它需要被隔离、需要网络、需要存�
 欢迎参与本书的写作和改进。
 
 - 发现错误或有建议？提 [Issue](https://github.com/HIT-ShanLin/OpenAgentBook/issues)
-- 想贡献内容？提 Pull Request
+- 贡献内容提 请提PR
 
